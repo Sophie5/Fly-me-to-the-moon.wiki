@@ -1,4 +1,9 @@
 # Act 1 - The festival
+## Characters: 
+* Goblin prince - main character
+* Goblin guard 1 -
+* Goblin Guard 2 -
+* Key shop owner -
 ## Main objective: Finish building the rocket
 Items needed
 ### Side objectives: 
