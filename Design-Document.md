@@ -12,9 +12,9 @@ Point and click comedy adventure about a goblin that goes to the moon and discov
 - Looky mechanics(observation)
 - Puzzle mechanics(linear and non-linear)
 
--can drag and drop items
--click on floor to move 
--click on item to bring up drop down screen of iteration options
+* can drag and drop items
+* click on floor to move 
+* click on item to bring up drop down screen of iteration options
 	
 	
 #### Plot: 
